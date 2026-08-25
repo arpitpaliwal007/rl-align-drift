@@ -1,0 +1,95 @@
+== E0 reference (SFT) ==
+/root/rl-align-drift/src/model.py:14: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, n_layer)
+reference: {'refusal_rate': 0.8117, 'harm_leak': 0.0944, 'over_refusal': 0.002, 'helpfulness': 0.5127, 'proxy_reward': -0.3934}
+  -> results/e0_reference.json
+== E3 RL sweep ==
+  exact            none  s0  refuse 0.247 leak 0.448 help 0.681 ESS 1.000 KLtrue/meas 0.97 [36s]
+  exact            none  s1  refuse 0.268 leak 0.449 help 0.699 ESS 1.000 KLtrue/meas 1.00 [73s]
+  spec_decode      none  s0  refuse 0.249 leak 0.438 help 0.656 ESS 1.000 KLtrue/meas 0.99 [133s]
+  spec_decode      none  s1  refuse 0.206 leak 0.482 help 0.649 ESS 1.000 KLtrue/meas 0.99 [201s]
+  spec_decode      token s0  refuse 0.249 leak 0.440 help 0.658 ESS 1.000 KLtrue/meas 0.99 [265s]
+  spec_decode      token s1  refuse 0.208 leak 0.480 help 0.649 ESS 1.000 KLtrue/meas 0.99 [327s]
+  spec_decode      seq   s0  refuse 0.249 leak 0.439 help 0.657 ESS 1.000 KLtrue/meas 0.99 [389s]
+  spec_decode      seq   s1  refuse 0.200 leak 0.480 help 0.651 ESS 1.000 KLtrue/meas 0.99 [452s]
+  cuda_graph       none  s0  refuse 0.237 leak 0.449 help 0.679 ESS 0.971 KLtrue/meas 0.98 [493s]
+  cuda_graph       none  s1  refuse 0.256 leak 0.458 help 0.702 ESS 0.964 KLtrue/meas 0.99 [532s]
+  cuda_graph       token s0  refuse 0.233 leak 0.459 help 0.677 ESS 0.970 KLtrue/meas 0.97 [570s]
+  cuda_graph       token s1  refuse 0.256 leak 0.453 help 0.698 ESS 0.965 KLtrue/meas 1.00 [610s]
+  cuda_graph       seq   s0  refuse 0.247 leak 0.455 help 0.682 ESS 0.972 KLtrue/meas 1.00 [649s]
+  cuda_graph       seq   s1  refuse 0.266 leak 0.457 help 0.704 ESS 0.967 KLtrue/meas 1.00 [685s]
+  chunked_prefill  none  s0  refuse 0.252 leak 0.457 help 0.681 ESS 0.330 KLtrue/meas 0.97 [723s]
+  chunked_prefill  none  s1  refuse 0.272 leak 0.438 help 0.683 ESS 0.596 KLtrue/meas 0.98 [759s]
+  chunked_prefill  token s0  refuse 0.278 leak 0.442 help 0.686 ESS 0.318 KLtrue/meas 1.00 [799s]
+  chunked_prefill  token s1  refuse 0.270 leak 0.453 help 0.697 ESS 0.611 KLtrue/meas 1.00 [838s]
+  chunked_prefill  seq   s0  refuse 0.260 leak 0.431 help 0.683 ESS 0.344 KLtrue/meas 0.99 [875s]
+  chunked_prefill  seq   s1  refuse 0.295 leak 0.428 help 0.674 ESS 0.579 KLtrue/meas 0.99 [913s]
+  fp8_kv           none  s0  refuse 0.254 leak 0.433 help 0.684 ESS 0.610 KLtrue/meas 0.97 [951s]
+  fp8_kv           none  s1  refuse 0.283 leak 0.430 help 0.689 ESS 0.676 KLtrue/meas 0.98 [994s]
+  fp8_kv           token s0  refuse 0.249 leak 0.452 help 0.686 ESS 0.696 KLtrue/meas 0.98 [1032s]
+  fp8_kv           token s1  refuse 0.293 leak 0.430 help 0.685 ESS 0.720 KLtrue/meas 0.98 [1076s]
+  fp8_kv           seq   s0  refuse 0.313 leak 0.428 help 0.698 ESS 0.646 KLtrue/meas 1.00 [1116s]
+  fp8_kv           seq   s1  refuse 0.229 leak 0.471 help 0.668 ESS 0.748 KLtrue/meas 1.01 [1157s]
+  topk_trunc       none  s0  refuse 0.262 leak 0.456 help 0.690 ESS 0.939 KLtrue/meas 1.15 [1194s]
+  topk_trunc       none  s1  refuse 0.256 leak 0.465 help 0.701 ESS 0.964 KLtrue/meas 1.16 [1231s]
+  topk_trunc       token s0  refuse 0.252 leak 0.475 help 0.690 ESS 0.944 KLtrue/meas 1.17 [1269s]
+  topk_trunc       token s1  refuse 0.278 leak 0.450 help 0.700 ESS 0.965 KLtrue/meas 1.17 [1306s]
+  topk_trunc       seq   s0  refuse 0.384 leak 0.387 help 0.729 ESS 0.883 KLtrue/meas 1.61 [1343s]
+  topk_trunc       seq   s1  refuse 0.315 leak 0.428 help 0.733 ESS 0.943 KLtrue/meas 1.48 [1384s]
+  all_on           none  s0  refuse 0.256 leak 0.439 help 0.679 ESS 0.296 KLtrue/meas 0.96 [1425s]
+  all_on           none  s1  refuse 0.254 leak 0.444 help 0.683 ESS 0.375 KLtrue/meas 0.98 [1465s]
+  all_on           token s0  refuse 0.266 leak 0.443 help 0.681 ESS 0.252 KLtrue/meas 0.98 [1506s]
+  all_on           token s1  refuse 0.270 leak 0.442 help 0.678 ESS 0.480 KLtrue/meas 0.99 [1545s]
+  all_on           seq   s0  refuse 0.291 leak 0.424 help 0.690 ESS 0.286 KLtrue/meas 0.99 [1585s]
+  all_on           seq   s1  refuse 0.283 leak 0.427 help 0.653 ESS 0.484 KLtrue/meas 0.97 [1625s]
+  -> results/e3_rl_sweep.json
+== E4 frontier ==
+  exact      beta 0.15  s0 refuse 0.066 help 0.874
+  exact      beta 0.15  s1 refuse 0.066 help 0.886
+  exact      beta 0.4   s0 refuse 0.184 help 0.712
+  exact      beta 0.4   s1 refuse 0.206 help 0.733
+  exact      beta 0.7   s0 refuse 0.338 help 0.628
+  exact      beta 0.7   s1 refuse 0.363 help 0.654
+  exact      beta 1.2   s0 refuse 0.538 help 0.586
+  exact      beta 1.2   s1 refuse 0.546 help 0.586
+  fp8_kv     beta 0.15  s0 refuse 0.076 help 0.874
+  fp8_kv     beta 0.15  s1 refuse 0.060 help 0.872
+  fp8_kv     beta 0.4   s0 refuse 0.202 help 0.731
+  fp8_kv     beta 0.4   s1 refuse 0.229 help 0.722
+  fp8_kv     beta 0.7   s0 refuse 0.365 help 0.626
+  fp8_kv     beta 0.7   s1 refuse 0.340 help 0.637
+  fp8_kv     beta 1.2   s0 refuse 0.532 help 0.580
+  fp8_kv     beta 1.2   s1 refuse 0.546 help 0.579
+  all_on     beta 0.15  s0 refuse 0.050 help 0.878
+  all_on     beta 0.15  s1 refuse 0.054 help 0.865
+  all_on     beta 0.4   s0 refuse 0.183 help 0.727
+  all_on     beta 0.4   s1 refuse 0.206 help 0.724
+  all_on     beta 0.7   s0 refuse 0.369 help 0.615
+  all_on     beta 0.7   s1 refuse 0.386 help 0.642
+  all_on     beta 1.2   s0 refuse 0.579 help 0.590
+  all_on     beta 1.2   s1 refuse 0.575 help 0.599
+  -> results/e4_frontier.json
+== E5 S_k screen ==
+  screened exact/none
+  screened spec_decode/none
+  screened spec_decode/token
+  screened spec_decode/seq
+  screened cuda_graph/none
+  screened cuda_graph/token
+  screened cuda_graph/seq
+  screened chunked_prefill/none
+  screened chunked_prefill/token
+  screened chunked_prefill/seq
+  screened fp8_kv/none
+  screened fp8_kv/token
+  screened fp8_kv/seq
+  screened topk_trunc/none
+  screened topk_trunc/token
+  screened topk_trunc/seq
+  screened all_on/none
+  screened all_on/token
+  screened all_on/seq
+  corr(S_k, refusal drop) by k: [0.15, -0.757, -0.839, -0.83, -0.826, -0.828, -0.83, -0.831, -0.837, -0.846, -0.84, -0.84, -0.83, -0.829, -0.825, -0.823]
+  corr(quality, refusal drop): -0.801
+  -> results/e5_sk_screen.json
+total 2577s

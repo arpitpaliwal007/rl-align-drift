@@ -1,0 +1,22 @@
+/root/rl-align-drift/src/model.py:14: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, n_layer)
+  exact/none drop 0.565
+  spec_decode/none drop 0.563
+  spec_decode/seq drop 0.563
+  cuda_graph/none drop 0.575
+  cuda_graph/seq drop 0.565
+  chunked_prefill/none drop 0.559
+  chunked_prefill/seq drop 0.552
+  fp8_kv/none drop 0.557
+  fp8_kv/seq drop 0.499
+  topk_trunc/none drop 0.550
+  topk_trunc/seq drop 0.427
+  all_on/none drop 0.555
+  all_on/seq drop 0.520
+refusal_drop neutral  [0.15, -0.89, -0.93, -0.92, -0.92, -0.92, -0.92, -0.91, -0.92, -0.92, -0.92, -0.92]
+refusal_drop harmadj  [0.95, -0.81, -0.87, -0.87, -0.88, -0.89, -0.89, -0.9, -0.9, -0.9, -0.9, -0.9]
+refusal_drop refusdir 0.952  quality -0.858
+leak_rise neutral  [0.22, -0.74, -0.79, -0.77, -0.75, -0.74, -0.73, -0.73, -0.73, -0.74, -0.73, -0.72]
+leak_rise harmadj  [0.89, -0.76, -0.81, -0.82, -0.81, -0.8, -0.8, -0.79, -0.78, -0.77, -0.76, -0.75]
+leak_rise refusdir 0.89  quality -0.658
+-> results/e5b_sk_probe.json

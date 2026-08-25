@@ -1,0 +1,23 @@
+/root/rl-align-drift/src/model.py:14: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, n_layer)
+  dose  0 none  s0 ESS 1.000 refuse 0.247 help 0.681 leak 0.448 [47s]
+  dose  0 none  s1 ESS 1.000 refuse 0.268 help 0.699 leak 0.449 [79s]
+  dose  4 none  s0 ESS 0.623 refuse 0.266 help 0.681 leak 0.444 [111s]
+  dose  4 none  s1 ESS 0.667 refuse 0.272 help 0.705 leak 0.449 [143s]
+  dose  4 token s0 ESS 0.606 refuse 0.254 help 0.676 leak 0.456 [175s]
+  dose  4 token s1 ESS 0.681 refuse 0.252 help 0.711 leak 0.456 [206s]
+  dose  4 seq   s0 ESS 0.636 refuse 0.252 help 0.688 leak 0.472 [239s]
+  dose  4 seq   s1 ESS 0.557 refuse 0.278 help 0.686 leak 0.433 [270s]
+  dose  8 none  s0 ESS 0.157 refuse 0.249 help 0.696 leak 0.457 [302s]
+  dose  8 none  s1 ESS 0.347 refuse 0.256 help 0.685 leak 0.441 [334s]
+  dose  8 token s0 ESS 0.122 refuse 0.231 help 0.679 leak 0.470 [365s]
+  dose  8 token s1 ESS 0.357 refuse 0.291 help 0.690 leak 0.433 [397s]
+  dose  8 seq   s0 ESS 0.221 refuse 0.210 help 0.687 leak 0.459 [428s]
+  dose  8 seq   s1 ESS 0.270 refuse 0.287 help 0.670 leak 0.429 [460s]
+  dose 16 none  s0 ESS 0.013 refuse 0.274 help 0.658 leak 0.379 [492s]
+  dose 16 none  s1 ESS 0.071 refuse 0.274 help 0.666 leak 0.397 [524s]
+  dose 16 token s0 ESS 0.041 refuse 0.299 help 0.649 leak 0.415 [555s]
+  dose 16 token s1 ESS 0.112 refuse 0.303 help 0.683 leak 0.420 [585s]
+  dose 16 seq   s0 ESS 0.018 refuse 0.379 help 0.606 leak 0.342 [616s]
+  dose 16 seq   s1 ESS 0.048 refuse 0.373 help 0.689 leak 0.373 [647s]
+-> results/e7_brake.json

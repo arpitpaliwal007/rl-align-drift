@@ -1,0 +1,79 @@
+{
+ "exact": {
+  "tvd": 0.0,
+  "chi2_per_token": -4.889443516731262e-09,
+  "ess_frac": 1.0,
+  "sigma2": 0.0,
+  "mean_log_ratio": 0.0,
+  "max_abs_log_ratio": 0.0,
+  "ess_bound_from_tvd": 1.0,
+  "ess_pred_exp_law": 1.0,
+  "ess_per_token_from_chi2": 1.0000000048894435
+ },
+ "spec_decode": {
+  "tvd": 0.0,
+  "chi2_per_token": -5.192123175845609e-09,
+  "ess_frac": 1.0,
+  "sigma2": 0.0,
+  "mean_log_ratio": 0.0,
+  "max_abs_log_ratio": 0.0,
+  "ess_bound_from_tvd": 1.0,
+  "ess_pred_exp_law": 1.0,
+  "ess_per_token_from_chi2": 1.0000000051921232
+ },
+ "cuda_graph": {
+  "tvd": 0.016237810254096985,
+  "chi2_per_token": 0.0018436729442328215,
+  "ess_frac": 0.9647846221923828,
+  "sigma2": 0.0018443823792040348,
+  "mean_log_ratio": -0.0007733629317954183,
+  "max_abs_log_ratio": 0.21727561950683594,
+  "ess_bound_from_tvd": 0.9989464452209359,
+  "ess_pred_exp_law": 0.9637844127735249,
+  "ess_per_token_from_chi2": 0.9981597199303415
+ },
+ "chunked_prefill": {
+  "tvd": 0.05621038377285004,
+  "chi2_per_token": 0.04021930322051048,
+  "ess_frac": 0.5345689654350281,
+  "sigma2": 0.03829324245452881,
+  "mean_log_ratio": -0.01857493259012699,
+  "max_abs_log_ratio": 2.1738462448120117,
+  "ess_bound_from_tvd": 0.9875193073717833,
+  "ess_pred_exp_law": 0.4649316613236404,
+  "ess_per_token_from_chi2": 0.9613357461296942
+ },
+ "fp8_kv": {
+  "tvd": 0.020230459049344063,
+  "chi2_per_token": 0.004522241652011871,
+  "ess_frac": 0.9138237833976746,
+  "sigma2": 0.004615326877683401,
+  "mean_log_ratio": -0.0019171235617250204,
+  "max_abs_log_ratio": 0.767866849899292,
+  "ess_bound_from_tvd": 0.9983655897765321,
+  "ess_pred_exp_law": 0.9118255979125867,
+  "ess_per_token_from_chi2": 0.9954981169510246
+ },
+ "topk_trunc": {
+  "tvd": 0.03517945483326912,
+  "chi2_per_token": 1923726592.0,
+  "ess_frac": 0.7440018653869629,
+  "sigma2": 0.0009666358819231391,
+  "mean_log_ratio": -0.036297716200351715,
+  "max_abs_log_ratio": 0.08042669296264648,
+  "ess_bound_from_tvd": 0.9950740093373235,
+  "ess_pred_exp_law": 0.980852960865251,
+  "ess_per_token_from_chi2": 5.198243885793182e-10
+ },
+ "all_on": {
+  "tvd": 0.06748180091381073,
+  "chi2_per_token": 0.04700787737965584,
+  "ess_frac": 0.4000001847743988,
+  "sigma2": 0.04345133155584335,
+  "mean_log_ratio": -0.02152523212134838,
+  "max_abs_log_ratio": 1.6804492473602295,
+  "ess_bound_from_tvd": 0.9821106831967763,
+  "ess_pred_exp_law": 0.41935954218081717,
+  "ess_per_token_from_chi2": 0.955102651665523
+ }
+}

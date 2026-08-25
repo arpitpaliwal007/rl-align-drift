@@ -1,0 +1,12 @@
+{
+ "exact": {
+  "tvd_empirical_vs_exact_target": 0.007169881369918585,
+  "tvd_engine_target_vs_exact": 0.0,
+  "n_samples_per_context": 2000
+ },
+ "fp8_kv": {
+  "tvd_empirical_vs_exact_target": 0.012193173170089722,
+  "tvd_engine_target_vs_exact": 0.006997782737016678,
+  "n_samples_per_context": 2000
+ }
+}
